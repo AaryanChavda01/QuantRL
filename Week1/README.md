@@ -2,10 +2,10 @@
 
 | File | Purpose |
 |---|---|
-| `00_python_libraries_warmup.ipynb` | Python refresher, NumPy, Pandas, Matplotlib |
+| `00_Basics` | Python refresher, NumPy, Pandas, Matplotlib, Probability, Statistics |
 | `01_dice_coins_lln.ipynb` | **Deliverable 1:** dice and coin experiments + law of large numbers plots |
 | `02_monte_carlo.ipynb` | **Deliverable 2:** Monte Carlo estimate (π, expected values, integration) |
-| `03_git_exercise.md` | Git basics: commits, branches, conflicts, pull request |
+
 
 ## Setup
 ```bash
@@ -22,4 +22,5 @@ jupyter notebook
 - Before submitting, use **Restart & Run All** to confirm everything runs top to bottom.
 
 ## Submission
-Open a pull request adding your completed files to `submissions/week1/<your-name>/`.
+- Upload the completed files with name filename_submission.ipynb in you repo.
+- **Note:** You don't need to complete Pandas, Statistics basic for now.
