@@ -46,7 +46,7 @@ Python, NumPy, Pandas, Matplotlib, Gymnasium. PyTorch is optional and only used 
 
 Firstly, We need to install Python(If you haven't already):
 
-I would recommend Python version 3.12.x, it will be good fro running everything required in this project.
+I would recommend Python version 3.12.x, it will be good for running everything required in this project.
 
 Video Guide for [Windows](https://www.youtube.com/watch?v=P7Q4_pqj7uc&pp=ygUTcHl0aG9uIDMuMTIgaW5zdGFsbA%3D%3D) and [Mac](https://www.youtube.com/watch?v=3x7AhrYMlws&pp=ygUaaW5zdGFsbCBweXRob24gMy4xMiBvbiBtYWPSBwkJsQgBhyohjO8%3D)
 
@@ -81,4 +81,3 @@ Git will be really helpful for all your future projects, so it will be great to 
 - Pro Git book (free): https://git-scm.com/book
 - Learn Git Branching (interactive): https://learngitbranching.js.org
 - GitHub Skills (hands-on courses): https://skills.github.com
-
